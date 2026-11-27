@@ -2,7 +2,7 @@
 
 为 [ZCode](https://zcode.com) 桌面客户端打造的深度定制外观扩展，在原生「设置 → 外观」面板中无缝集成 **9 款主题**、**14 套意境插画**、**4 种字体** 与 **输入框呼吸光晕** 控制。
 
-![雪御前截图预览](雪御前截图预览.PNG)
+![雪御前截图预览](https://github.com/quanpy/ZCode-theme-wiiMedia/blob/master/%E9%9B%AA%E5%BE%A1%E5%89%8D%E6%88%AA%E5%9B%BE%E9%A2%84%E8%A7%88.png)
 
 ---
 
